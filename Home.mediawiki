@@ -1,3 +1,4 @@
+[[File:OCP-Open-compute-archival-storage-1x-v1-38a.png|right]]
 ==WELCOME==
 
 Welcome to the OCP '''Thermal Sim Methodology''' workstream page
@@ -6,14 +7,14 @@ The Thermal Sim Methodology will standardize aspects of the thermal characteriza
 
 ==Links==
 
-:- [https://ocp-all.groups.io/g/OCP-Storage Storage Project Mailing List]
-:- [http://opencompute.org/projects/storage/ OCP website]
-:- [http://opencompute.org/projects/projects-calendar/ OCP Calendar]
+*[https://ocp-all.groups.io/g/OCP-Storage Storage Project Mailing List]
+*[http://opencompute.org/projects/storage/ OCP website]
+*[http://opencompute.org/projects/projects-calendar/ OCP Calendar]
 
 ==Leads==
 
-:- [mailto:dave.landsman@wdc.com Dave Landsman] (Western Digital)
-:- [mailto:amber.huffman@ocproject.net Amber Huffman] (Google)
+*[mailto:dave.landsman@wdc.com Dave Landsman] (Western Digital)
+*[mailto:amber.huffman@ocproject.net Amber Huffman] (Google)
 
 ==Documents==
 
@@ -86,14 +87,14 @@ Important Note: Please do not submit confidential information to the Project Com
 ==Meetings==
 
 ==Recordings from Past Calls==
-:- [https://www.youtube.com/watch?v=ZIayR44gwdA November 19th, 2020]
-:- [https://www.youtube.com/watch?v=7PXcGPkOGJI November 5th, 2020]
-:- [https://www.youtube.com/watch?v=89aEL1_PwEo August 6th, 2020]
-:- [https://www.youtube.com/watch?v=dhLTnFGKCus July 30th, 2020]
-:- [https://www.youtube.com/watch?v=JgNR1iP_Gc8 July 23rd, 2020]
-:- [https://www.youtube.com/watch?v=K8TW-LMCDCI July 16th, 2020]
-:- [https://www.youtube.com/watch?v=SSGFPa7SvlI June 25th, 2020]
-:- [https://www.youtube.com/watch?v=mUUQl0ANPpE&feature=youtu.be February 27th, 2020]
-:- February 20th, 2020
-:- [https://www.youtube.com/watch?v=yJd80c4XHGU&feature=youtu.be February 13th, 2020]
-:- [https://www.youtube.com/watch?v=PkyVGFyxK3M&feature=youtu.be February 6th, 2020]
+*[https://www.youtube.com/watch?v=ZIayR44gwdA November 19th, 2020]
+*[https://www.youtube.com/watch?v=7PXcGPkOGJI November 5th, 2020]
+*[https://www.youtube.com/watch?v=89aEL1_PwEo August 6th, 2020]
+*[https://www.youtube.com/watch?v=dhLTnFGKCus July 30th, 2020]
+*[https://www.youtube.com/watch?v=JgNR1iP_Gc8 July 23rd, 2020]
+*[https://www.youtube.com/watch?v=K8TW-LMCDCI July 16th, 2020]
+*[https://www.youtube.com/watch?v=SSGFPa7SvlI June 25th, 2020]
+*[https://www.youtube.com/watch?v=mUUQl0ANPpE&feature=youtu.be February 27th, 2020]
+*February 20th, 2020
+*[https://www.youtube.com/watch?v=yJd80c4XHGU&feature=youtu.be February 13th, 2020]
+*[https://www.youtube.com/watch?v=PkyVGFyxK3M&feature=youtu.be February 6th, 2020]
